@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trie Autocomplete Search | Glassmorphism UI</title>
+    <meta name="description" content="Fast trie-powered autocomplete with smooth animations and glassmorphism UI." />
+    <meta property="og:title" content="Trie Autocomplete Search" />
+    <meta property="og:description"
+        content="Fast trie-powered autocomplete with smooth animations and glassmorphism UI." />
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Trie Autocomplete</h1>
+            <p class="subtitle">Real-time suggestions powered by Trie data structure</p>
+        </header>
+
+        <main class="main">
+            <div class="search-container" role="combobox" aria-expanded="false" aria-owns="suggestions-listbox">
+                <div class="input-wrapper">
+                    <input id="search-input" type="text" placeholder="Start typing to search..."
+                        aria-label="Search input" aria-autocomplete="list" aria-controls="suggestions-listbox"
+                        class="search-input" />
+
+                    <div class="input-icon">
+                        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                        <div class="loading-spinner hidden">
+                            <div class="spinner"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="suggestions-dropdown" class="suggestions-dropdown hidden">
+                    <div id="error-message" class="error-message hidden"></div>
+                    <ul id="suggestions-listbox" class="suggestions-list" role="listbox"></ul>
+                </div>
+            </div>
+
+            <div id="keyboard-hints" class="keyboard-hints hidden">
+                ↑↓ Navigate • ↵ Select • Esc Close
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Type to see Trie-powered autocomplete in action</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
